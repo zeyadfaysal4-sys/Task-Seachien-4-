@@ -6,6 +6,7 @@ namespace Task__Seachien_4_
     {
         public string Name { get; set; }
         public double Balance { get; set; }
+        // this is comment 
 
         public Account(string name = "Unnamed Account", double balance = 0.0)
         {
